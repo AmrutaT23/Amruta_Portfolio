@@ -1,6 +1,7 @@
 import React, { useRef, useEffect, useState } from "react";
 import person from "../assets/person11.png";
 import "../css/AboutSection.css";
+import resume from "../assets/Amruta_thakare_resume.pdf"
 
 const AboutSection = () => {
   const sectionRef = useRef(null);
@@ -75,7 +76,7 @@ const AboutSection = () => {
             experiences.
           </p>
           <a
-            href="../assets/Amruta_Thakare_Resume.pdf"
+            href={resume}
             download
             className="w-24 text-white items-center mt-6 block px-4 py-2 rounded-lg 
              bg-gradient-to-r from-violet-600 to-violet-400 font-bold 
