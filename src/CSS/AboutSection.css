@@ -1,0 +1,45 @@
+.mainDiv {
+  width: 100%;
+  height: 100vh;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.textImg {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.textLogoDiv {
+  width: 100%;
+}
+
+.imageDiv {
+  width: 100%;
+  margin-top:-138px;
+  /* border-radius: 50px; */
+  
+}
+
+@media(min-width:1024px){
+  .textImg {
+    flex-direction: row;
+    gap: 5%;
+  }
+  .textLogoDiv {
+    width: 50%;
+  }
+  
+
+  .imageDiv {
+    width: 45%;
+  }
+  img {
+    width: 100%;
+  }
+  /* p{
+    margin-top: 20px;
+    border-radius: 10px;
+  } */
+}
