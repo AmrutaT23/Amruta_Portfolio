@@ -1,7 +1,7 @@
 import React, { useRef, useEffect, useState } from "react";
 import person from "../assets/person11.png";
-import "../css/AboutSection.css";
-import resume from "../assets/Amruta_thakare_resume.pdf"
+import "../CSS/AboutSection.css";
+import resume from "../assets/Resume_Amruta_Thakare.pdf"
 
 const AboutSection = () => {
   const sectionRef = useRef(null);
